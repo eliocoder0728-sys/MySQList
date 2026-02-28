@@ -1,0 +1,4 @@
+E:/C++_CODE/MySQList/build/CMakeFiles/my_sqlist.dir
+E:/C++_CODE/MySQList/build/CMakeFiles/RUN_TESTS.dir
+E:/C++_CODE/MySQList/build/CMakeFiles/ALL_BUILD.dir
+E:/C++_CODE/MySQList/build/CMakeFiles/ZERO_CHECK.dir
